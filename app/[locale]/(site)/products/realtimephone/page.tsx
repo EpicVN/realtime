@@ -9,7 +9,6 @@ import {
   FaFeather,
   FaVolumeHigh,
   FaNetworkWired,
-  FaLayerGroup,
   FaShieldHalved,
   FaWandMagicSparkles,
   FaLanguage,
@@ -18,6 +17,9 @@ import {
   FaWindows,
   FaPalette,
   FaEnvelopeCircleCheck,
+  FaCompress,
+  FaLayerGroup,
+  FaThumbtack,
 } from "react-icons/fa6";
 import { useTranslations } from "next-intl"; // <-- Import hook dịch thuật
 
@@ -152,6 +154,24 @@ const RealtimePhonePage = () => {
 
   // Đưa PHONE_FEATURES vào trong Component để dùng được hàm t()
   const PHONE_FEATURES: FeatureItem[] = [
+    {
+      icon: <FaCompress />,
+      title: t("Features.items.compact_mode.title"),
+      desc: t("Features.items.compact_mode.desc"),
+      badge: t("Features.newBadge"),
+    },
+    {
+      icon: <FaThumbtack />,
+      title: t("Features.items.always_on_top.title"),
+      desc: t("Features.items.always_on_top.desc"),
+      badge: t("Features.newBadge"),
+    },
+    {
+      icon: <FaLayerGroup />,
+      title: t("Features.items.multi_window.title"),
+      desc: t("Features.items.multi_window.desc"),
+      badge: t("Features.newBadge"),
+    },
     {
       icon: <FaFeather />,
       title: t("Features.items.free_light.title"),

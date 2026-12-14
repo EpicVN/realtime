@@ -523,13 +523,54 @@
                 "copyright_title": "THÔNG BÁO BẢN QUYỀN:",
                 "copyright_body": "Tài liệu và mã nguồn này là tài sản độc quyền của Realtime Solutions. Mọi hành vi sử dụng, sao chép hoặc phân phối đều bắt buộc phải có sự đồng ý bằng văn bản từ chủ sở hữu.",
                 "copyright_contact_label": "Liên hệ cấp phép:",
-                "copyright_email": "sales@realtime.vn"
+                "copyright_email": "sales@realtime.vn",
+                "workspace": {
+                    "badge": "Nâng cấp trải nghiệm làm việc",
+                    "title": "Linh hoạt tối đa trên mọi không gian làm việc",
+                    "subtitle": "Ba tính năng đa nhiệm mới giúp tổng đài viên và nhân viên kinh doanh xử lý cuộc gọi nhanh chóng ngay trên màn hình làm việc hằng ngày.",
+                    "compact": {
+                        "title": "Compact Mode — Siêu thu gọn",
+                        "desc": "Thu gọn ứng dụng thành thanh gọi mini tinh giản, giữ trọn ô nhập số nhấn Enter gọi ngay và lịch sử gần nhất, giải phóng tối đa diện tích màn hình.",
+                        "demo_expand": "Xem đầy đủ",
+                        "demo_compact": "Siêu thu gọn",
+                        "demo_placeholder": "Nhập số, Enter để gọi"
+                    },
+                    "pin": {
+                        "title": "Ghim ứng dụng (Always on Top)",
+                        "desc": "Cố định RealtimePhone luôn hiển thị phía trên CRM, bảng tính Excel hay trình duyệt web. Nhận và gọi điện tức thì mà không cần chuyển cửa sổ.",
+                        "demo_pinned": "Đã ghim",
+                        "demo_unpinned": "Ghim"
+                    },
+                    "multiWindow": {
+                        "title": "Tách cửa sổ theo từng tài khoản",
+                        "desc": "Mở độc lập mỗi tài khoản SIP trên một cửa sổ riêng biệt. Dễ dàng trực song song nhiều đầu số Hotline, CSKH và Kinh doanh trên cùng một máy tính.",
+                        "demo_online": "Trực tuyến",
+                        "demo_calling": "Đang đàm thoại..."
+                    }
+                }
             },
             "Page": {
                 "Features": {
                     "sectionTitle": "Tính năng của RealtimePhone",
                     "sectionDesc": "Mang đến trải nghiệm giao tiếp tối ưu cho doanh nghiệp.",
+                    "newBadge": "Mới",
                     "items": {
+                        "compact_mode": {
+                            "title": "Compact Mode (Siêu thu gọn)",
+                            "desc": "Thu gọn ứng dụng thành thanh gọi mini tinh gọn, hỗ trợ nhập số nhấn Enter gọi ngay và xem lịch sử gần nhất mà không chiếm diện tích màn hình."
+                        },
+                        "always_on_top": {
+                            "title": "Ghim ứng dụng (Always on Top)",
+                            "desc": "Cố định RealtimePhone luôn hiển thị nổi phía trên CRM, Excel hay trình duyệt để nghe và gọi tức thì mà không cần chuyển cửa sổ."
+                        },
+                        "multi_window": {
+                            "title": "Tách cửa sổ đa tài khoản",
+                            "desc": "Mở độc lập mỗi tài khoản SIP trên một cửa sổ riêng biệt, giúp trực song song nhiều đầu số Hotline, CSKH và Kinh doanh cùng lúc."
+                        },
+                        "easy_setup": {
+                            "title": "Dễ thiết lập & Đa nền tảng",
+                            "desc": "Giao diện trực quan, cài đặt và cấu hình tài khoản nhanh chóng trên cả Windows và macOS."
+                        },
                         "free_light": {
                             "title": "Gọn nhẹ & Mượt mà",
                             "desc": "Không quảng cáo, chiếm rất ít tài nguyên hệ thống, vận hành ổn định và mượt mà ngay cả trên các máy tính cấu hình yếu."
@@ -549,10 +590,6 @@
                         "security": {
                             "title": "Mã hóa bảo mật",
                             "desc": "Hỗ trợ bảo mật cuộc gọi thông qua TLS/SRTP."
-                        },
-                        "easy_setup": {
-                            "title": "Dễ thiết lập",
-                            "desc": "Giao diện đơn giản, dễ cài đặt trên Windows."
                         },
                         "multilingual": {
                             "title": "Đa ngôn ngữ",

@@ -523,13 +523,54 @@
                 "copyright_title": "COPYRIGHT NOTICE:",
                 "copyright_body": "This material is proprietary to Realtime Solutions. Any use, reproduction, or distribution requires prior written permission from the owner.",
                 "copyright_contact_label": "Licensing contact:",
-                "copyright_email": "sales@realtime.vn"
+                "copyright_email": "sales@realtime.vn",
+                "workspace": {
+                    "badge": "Workspace Upgrades",
+                    "title": "Built for Seamless Multitasking",
+                    "subtitle": "Three new workflow features designed to help call center agents and sales teams handle calls faster right alongside their daily tools.",
+                    "compact": {
+                        "title": "Compact Mode",
+                        "desc": "Shrink the app into a sleek mini bar with Enter-to-dial and quick recent calls, keeping your screen clutter-free while staying ready to call.",
+                        "demo_expand": "Expand",
+                        "demo_compact": "Compact",
+                        "demo_placeholder": "Enter number, press Enter"
+                    },
+                    "pin": {
+                        "title": "Always on Top",
+                        "desc": "Pin RealtimePhone above your CRM, spreadsheets, or browser windows. Answer and place calls immediately without switching tabs or losing focus.",
+                        "demo_pinned": "Pinned",
+                        "demo_unpinned": "Pin"
+                    },
+                    "multiWindow": {
+                        "title": "Multi-Window per Account",
+                        "desc": "Pop out a dedicated, independent window for each SIP account. Effortlessly manage multiple hotlines, support, and sales lines side by side.",
+                        "demo_online": "Online",
+                        "demo_calling": "On a call..."
+                    }
+                }
             },
             "Page": {
                 "Features": {
                     "sectionTitle": "RealtimePhone Features",
                     "sectionDesc": "Delivering an optimal communication experience for businesses.",
+                    "newBadge": "New",
                     "items": {
+                        "compact_mode": {
+                            "title": "Compact Mode",
+                            "desc": "Shrink the app into an ultra-compact calling bar with Enter-to-dial and recent calls while freeing up your desktop workspace."
+                        },
+                        "always_on_top": {
+                            "title": "Always on Top",
+                            "desc": "Pin RealtimePhone above your CRM, spreadsheets, or browser windows to answer and place calls instantly without switching tabs."
+                        },
+                        "multi_window": {
+                            "title": "Multi-Window per Account",
+                            "desc": "Pop out a separate window for each SIP account, making it easy to manage multiple support, sales, and hotline numbers simultaneously."
+                        },
+                        "easy_setup": {
+                            "title": "Easy Setup & Cross-Platform",
+                            "desc": "Clean, intuitive interface with quick installation and account configuration on both Windows and macOS."
+                        },
                         "free_light": {
                             "title": "Lightweight & Smooth",
                             "desc": "Ad-free with minimal system resource usage, ensuring smooth and stable performance even on low-spec computers."
@@ -549,10 +590,6 @@
                         "security": {
                             "title": "Security Encryption",
                             "desc": "Supports call security via TLS/SRTP."
-                        },
-                        "easy_setup": {
-                            "title": "Easy Setup",
-                            "desc": "Simple interface, easy to install on Windows."
                         },
                         "multilingual": {
                             "title": "Multilingual",
